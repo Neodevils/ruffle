@@ -1,0 +1,22 @@
+{
+  "title": "Graphics.readGraphicsData round-trip",
+  "base": "99fd3d0fe77c5ea7884e30e00183d4f16f2f0111",
+  "after": "e708292505d9cc52d70274118c26bab5de7f0fc5",
+  "createdAt": "2026-12-19T21:55:25.094164+00:00",
+  "diffThreshold": 24,
+  "embedded": true,
+  "pairs": [
+    {
+      "id": "vector-roundtrip",
+      "name": "vector-roundtrip",
+      "note": "The right-hand drawGraphicsData copy appears only after readGraphicsData returns the source artwork.",
+      "before": "before/vector-roundtrip.png",
+      "after": "after/vector-roundtrip.png",
+      "beforeSHA256": "aef5e0f6613e49159282449126db061bab561295ae89d4fa2bdf408a4aa2fa70",
+      "afterSHA256": "e35a6230c9ca293aa6d8058cfe0f3407d565ce2f054fb65d0b1bb3bc48ab01e4",
+      "identical": false,
+      "changedPercent": 6.76,
+      "diff": "diff/vector-roundtrip.png"
+    }
+  ]
+}
