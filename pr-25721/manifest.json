@@ -1,0 +1,34 @@
+{
+  "title": "Graphics.readGraphicsData in Dungeon Blitz",
+  "base": "99fd3d0fe77c5ea7884e30e00183d4f16f2f0111",
+  "after": "e708292505d9cc52d70274118c26bab5de7f0fc5",
+  "createdAt": "2026-12-19T22:27:12.333295+00:00",
+  "diffThreshold": 24,
+  "embedded": true,
+  "pairs": [
+    {
+      "id": "character-selection",
+      "name": "character-selection",
+      "note": "Real Dungeon Blitz character selection: upstream master leaves the level-50 Mage as a black silhouette; the PR build renders the armored character normally.",
+      "before": "before/character-selection.png",
+      "after": "after/character-selection.png",
+      "beforeSHA256": "7e5459a3f8d8f57d64c43f2a90956c0cba189c62a786472b1497e68b03472ac7",
+      "afterSHA256": "73a666617648d402b005597c1ad0be582ef46bcd108142eae2f333032a2db2f9",
+      "identical": false,
+      "changedPercent": 2.31,
+      "diff": "diff/character-selection.png"
+    },
+    {
+      "id": "character-detail",
+      "name": "character-detail",
+      "note": "Same 500x660 crop from both full captures: vector recoloring/equipment details appear only with Graphics.readGraphicsData.",
+      "before": "before/character-detail.png",
+      "after": "after/character-detail.png",
+      "beforeSHA256": "b64b4a78970341a58e41fdd252b763c6bdcff10464a3605ea5a1288f123ae431",
+      "afterSHA256": "01b44a94a21e71c52fd133e21a3b3a0f3e9e63ca4954acccde14e71ef570a26a",
+      "identical": false,
+      "changedPercent": 26.41,
+      "diff": "diff/character-detail.png"
+    }
+  ]
+}
